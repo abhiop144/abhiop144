@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there, I'm Abhinav! 👋
 
-<!--
-**abhiop144/abhiop144** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 About Me
+- 🎓 **Branch:** Computer Science and Engineering (CSE) with AI & Machine Learning
+- 📅 **Expected Graduation:** 2029
+- 🎯 **Goal:** I hope to master core CSE and AIML concepts through proper guidance and hands-on practical exposure.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Interests
+- **Languages:** Python (Specialization), HTML/CSS/JS
+- **Projects:**  Cyber-Carnival Project, JEE TOPIC CLASSIFIER
+- **Interests:** Artificial Intelligence, Web Development, Competitive Programming,Machine Learning
+---
+*“Coding the future, one algorithm at a time.”*
